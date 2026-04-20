@@ -1,5 +1,5 @@
 public enum Result {
-    WIN,
-    LOSE,
+    BLACKWIN,
+    BLACKLOSE,
     DRAW
 }
